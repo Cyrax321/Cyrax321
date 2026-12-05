@@ -1,5 +1,4 @@
-# Hi, I'm [Beans (Anandhu P Shaji)](https://github.com/Cyrax321)
-
+# Hi, I'm Beans aka Anandhu P Shaji
 [![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Cyrax321%20(16%20Models)-yellow)](https://huggingface.co/Cyrax321)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-24%20Core%20Fixes-FF6F00?logo=tensorflow&logoColor=white)](https://github.com/Cyrax321/tensorflow)
 [![Portfolio](https://img.shields.io/badge/Portfolio-anandhupshaji.me-blue)](https://anandhupshaji.me)
