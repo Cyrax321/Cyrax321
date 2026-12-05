@@ -1,5 +1,9 @@
 # Hi, I'm [Beans](https://github.com/Cyrax321)
 
+[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Cyrax321%20(16%20Models)-yellow)](https://huggingface.co/Cyrax321)
+[![Portfolio](https://img.shields.io/badge/Portfolio-anandhupshaji.me-blue)](https://anandhupshaji.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-anandhupshaji-0A66C2)](https://linkedin.com/in/anandhupshaji)
+
 I am an ML systems engineer, TensorFlow core contributor, and founder building an independent AI lab dedicated to **Sovereign Machine Intelligence.**
 
 I believe every individual deserves uncompromising privacy without diluting themselves into centralized systems, and every organization must own sovereign AI: models, data, and agent runtimes they govern locally, without leaking proprietary state to cloud monopolies.
@@ -58,7 +62,29 @@ Both CONTINUUM and SNAGLINE are community-driven, active open-source projects we
 
 ### 2. Task-Specific Sovereign Models and Domain Specialization
 
-Engineering specialized, sample-efficient models designed exclusively for high-stakes operational domains, runnable on local or private infrastructure with zero external data egress.
+Engineering specialized, sample-efficient models designed exclusively for high-stakes operational domains, runnable on local or private infrastructure with zero external data egress. All 16 open-weight models are published on **[Hugging Face (`Cyrax321`)](https://huggingface.co/Cyrax321)**.
+
+- **[MIEU-M1 Model Family](https://github.com/Cyrax321/mieu)** · [[MIEU-M1-Nano (HF)](https://huggingface.co/Cyrax321/MIEU-M1-Nano)] · [[MIEU-M1-Mini (HF)](https://huggingface.co/Cyrax321/MIEU-M1-Mini)] · [[GitHub Codebase](https://github.com/Cyrax321/mieu)]  
+  *Bi-temporal agent memory model family for consumer CPU, edge, and low-VRAM deployment.*  
+  **Apache 2.0 · 149M Gatekeeper + 600M Consolidator (749M pipeline) · PyTorch / ONNX / GGUF (`F16`, `Q4_K_M`, `Q8_0`)**
+  - **[MIEU-M1-Nano](https://huggingface.co/Cyrax321/MIEU-M1-Nano)** (`149M`): Multi-task encoder-side salience gatekeeper, `256`-d dense bi-encoder, pairwise conflict reranker, and `4 -> 16 -> 1` state-conditioned novelty gate (`Alibaba-NLP/gte-modernbert-base`).
+  - **[MIEU-M1-Mini](https://huggingface.co/Cyrax321/MIEU-M1-Mini)** (`600M`): Causal bi-temporal memory consolidator trained with SFT, on-policy Verifier-Guided DPO (VO-DPO), and Contrastive DPO regularization (`Qwen/Qwen3-0.6B`), emitting `E-R-V-T-v1` JSON operations (`ADD`, `UPDATE`, `DELETE`, `NOOP`) with soft invalidation (`t_valid`, `t_invalid`, `t_ingested`).
+
+- **[Twinkie-2B](https://huggingface.co/Cyrax321/twinkie-2b)**  
+  *Child-safety and educational conversational assistant (`Qwen/Qwen3.5-2B`, LoRA + GGUF).*  
+  **Source-Available · Conversational Safety & Education · Safetensors + GGUF**
+
+- **[TUI-Voice-Mini-ML](https://huggingface.co/Cyrax321/tui-voice-mini-ml)**  
+  *Compact Malayalam edge Text-to-Speech (TTS) model trained on `ai4bharat/Rasa`.*  
+  **Apache 2.0 · Edge Speech Synthesis · ONNX + OpenVINO**
+
+- **[Calibron-D1 Model Family](https://huggingface.co/Cyrax321/calibron-d1-small)** · [[Calibron-D1-Small](https://huggingface.co/Cyrax321/calibron-d1-small)] · [[Calibron-D1-Nano](https://huggingface.co/Cyrax321/calibron-d1-nano)]  
+  *Offline reinforcement learning and uncertainty-estimation decision-intelligence models (MuJoCo Hopper / Edge AI).*  
+  **AGPL-3.0 · PyTorch / Safetensors**
+
+- **[RIEA-R1-Small](https://huggingface.co/Cyrax321/riea-r1-small)**  
+  *Multilingual Matryoshka retrieval and quantized embedding model (`mmBERT`).*  
+  **AGPL-3.0 · Dense Retrieval · ONNX + Safetensors**
 
 - **[QwerySmith Model Family](https://github.com/Cyrax321/QwerySmith-1.0)** · [[Research Paper (PDF)](https://drive.google.com/file/d/1sN1eVn7LpOi6cLEI1euxOT2cByBoXLlg/view?usp=sharing)] · [[GitHub Codebase](https://github.com/Cyrax321/QwerySmith-1.0)]  
   *Production Text-to-SQL research pipeline and self-healing autonomous database agent (Qwen3-4B base foundation + QLoRA via Unsloth and TRL).*  
@@ -82,6 +108,30 @@ Engineering specialized, sample-efficient models designed exclusively for high-s
 - **[maya-healthcare-llm](https://github.com/Cyrax321/maya-healthcare-llm)**  
   *Research-grade sovereign healthcare operations LLM.*  
   Reproducible, production-oriented fine-tuning and evaluation suite specializing in non-clinical hospital administration, bed occupancy forecasting, workforce rostering, and operating room logistics.
+
+<details>
+<summary>View Full Hugging Face Model Directory (16 Published Models)</summary>
+
+| Model | Domain / Role | Formats | License | Link |
+|:------|:--------------|:--------|:--------|:-----|
+| **MIEU-M1-Nano** | Agent Memory Gatekeeper, Reranker & Bi-Encoder (`149M`) | FP32, FP16, ONNX | Apache-2.0 | [HF](https://huggingface.co/Cyrax321/MIEU-M1-Nano) |
+| **MIEU-M1-Mini** | Bi-Temporal Memory Consolidator (`600M`) | FP32, FP16, GGUF | Apache-2.0 | [HF](https://huggingface.co/Cyrax321/MIEU-M1-Mini) |
+| **Twinkie-2B** | Child-Safety & Education Assistant (`2B`) | Safetensors, GGUF | Source-Available | [HF](https://huggingface.co/Cyrax321/twinkie-2b) |
+| **TUI-Voice-Mini-ML** | Malayalam Edge Text-to-Speech | ONNX, OpenVINO | Apache-2.0 | [HF](https://huggingface.co/Cyrax321/tui-voice-mini-ml) |
+| **Calibron-D1-Small** | Offline RL & Uncertainty Decision Intelligence | Safetensors | AGPL-3.0 | [HF](https://huggingface.co/Cyrax321/calibron-d1-small) |
+| **Calibron-D1-Nano** | Edge Offline RL & Uncertainty Decision Intelligence | Safetensors | AGPL-3.0 | [HF](https://huggingface.co/Cyrax321/calibron-d1-nano) |
+| **RIEA-R1-Small** | Multilingual Matryoshka Retrieval Embeddings | ONNX, Safetensors | AGPL-3.0 | [HF](https://huggingface.co/Cyrax321/riea-r1-small) |
+| **QwerySmith-2.0-dev-seed1** | RAG & Citation-Grounded Text-to-SQL (`8B`, Seed 1) | PEFT LoRA | Apache-2.0 | [HF](https://huggingface.co/Cyrax321/QwerySmith-2.0-dev-seed1) |
+| **QwerySmith-2.0-dev-seed2** | RAG & Citation-Grounded Text-to-SQL (`8B`, Seed 2) | PEFT LoRA | Apache-2.0 | [HF](https://huggingface.co/Cyrax321/QwerySmith-2.0-dev-seed2) |
+| **QwerySmith-2.0-dev-seed3** | RAG & Citation-Grounded Text-to-SQL (`8B`, Seed 3) | PEFT LoRA | Apache-2.0 | [HF](https://huggingface.co/Cyrax321/QwerySmith-2.0-dev-seed3) |
+| **QwerySmith-1.1** | Multi-Source Text-to-SQL (`4B` LoRA) | PEFT LoRA | MIT | [HF](https://huggingface.co/Cyrax321/QwerySmith-1.1) |
+| **QwerySmith-1.1-Merged** | Multi-Source Text-to-SQL (`4B` Merged) | Safetensors | — | [HF](https://huggingface.co/Cyrax321/QwerySmith-1.1-Merged) |
+| **QwerySmith-1.1-GGUF** | Multi-Source Text-to-SQL (`4B` Quantized) | GGUF | — | [HF](https://huggingface.co/Cyrax321/QwerySmith-1.1-GGUF) |
+| **QwerySmith-1.0** | Text-to-SQL (`4B` LoRA) | PEFT LoRA | MIT | [HF](https://huggingface.co/Cyrax321/QwerySmith-1.0) |
+| **QwerySmith-1.0-Merged** | Text-to-SQL (`4B` Merged) | Safetensors | Apache-2.0 | [HF](https://huggingface.co/Cyrax321/QwerySmith-1.0-Merged) |
+| **QwerySmith-1.0-GGUF** | Text-to-SQL (`4B` Quantized) | GGUF | — | [HF](https://huggingface.co/Cyrax321/QwerySmith-1.0-GGUF) |
+
+</details>
 
 ---
 
@@ -179,4 +229,4 @@ I actively experiment with state of the art foundation models, coding agents, an
 
 ## Get in Touch
 
-Portfolio: https://anandhupshaji.me · LinkedIn: https://linkedin.com/in/anandhupshaji · Email: cyrax8590@gmail.com
+Portfolio: https://anandhupshaji.me · Hugging Face: https://huggingface.co/Cyrax321 · LinkedIn: https://linkedin.com/in/anandhupshaji · Email: cyrax8590@gmail.com
