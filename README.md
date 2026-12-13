@@ -1,3 +1,7 @@
+<div align="center">
+<img src="assets/gradient-top.png" alt="" width="100%">
+</div>
+
 # Anandhu P. Shaji (Beans)
 
 Founder, [Under Research Labs](https://github.com/Under-Research-Labs). ML systems engineer and researcher.
@@ -71,3 +75,7 @@ I work on agent infrastructure that can be audited and run locally: agents that 
 Python · C++17 · PyTorch · TensorFlow/XLA · ONNX/GGUF · MCP · LangGraph · TypeScript
 
 [Portfolio](https://anandhupshaji.me) · [Hugging Face](https://huggingface.co/Cyrax321) · [LinkedIn](https://linkedin.com/in/anandhupshaji) · cyrax8590@gmail.com
+
+<div align="center">
+<img src="assets/gradient-bottom.png" alt="" width="100%">
+</div>
