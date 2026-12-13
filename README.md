@@ -1,3 +1,7 @@
+<div align="center">
+<img src="assets/pixel-wave.gif" alt="Animated pixel dither wave" width="100%">
+</div>
+
 # Anandhu P. Shaji (Beans)
 
 Founder, [Under Research Labs](https://github.com/Under-Research-Labs). ML systems engineer and researcher.
