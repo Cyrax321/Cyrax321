@@ -11,7 +11,7 @@ I believe every individual deserves uncompromising privacy without diluting them
 Centralized AI stacks are fundamentally brittle and insecure. Real-world autonomy requires three co-designed layers:
 - **Execution Harnesses That Do Not Break**: Deterministic runtimes with cryptographic event hashing, immutable action ledgers, and semantic checkpoints.
 - **Bi-Temporal Agent Memory**: Lightweight gatekeepers, hybrid retrievers, and structured consolidators that preserve historical validity without context bloat.
-- **Task-Specific Sovereign Models**: Lean, domain-specialized architectures runnable privately offline or on-premises with zero external data egress.
+- **Task-Specific Models**: Lean, domain-specialized architectures runnable privately offline or on-premises with zero external data egress.
 
 ---
 
