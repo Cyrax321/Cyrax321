@@ -4,7 +4,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-anandhupshaji.me-blue)](https://anandhupshaji.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-anandhupshaji-0A66C2)](https://linkedin.com/in/anandhupshaji)
 
-I am an ML systems engineer, TensorFlow core contributor, and founder building an independent AI lab dedicated to **Sovereign Machine Intelligence**.
+I am an ML systems engineer, TensorFlow core contributor, and founder building an independent AI lab dedicated to ** Machine Intelligence**.
 
 I believe every individual deserves uncompromising privacy without diluting themselves into centralized systems, and every organization must own sovereign AI: models, data, and agent runtimes they govern locally, without leaking proprietary state to cloud monopolies.
 
