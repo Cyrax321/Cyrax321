@@ -70,4 +70,4 @@ I work on agent infrastructure that can be audited and run locally: agents that 
 
 Python · C++17 · PyTorch · TensorFlow/XLA · ONNX/GGUF · MCP · LangGraph · TypeScript
 
-[Portfolio](https://anandhupshaji.me) · [Hugging Face](https://huggingface.co/Cyrax321) · [LinkedIn](https://linkedin.com/in/anandhupshaji) · cyrax8590@gmail.com
+[Portfolio](https://anandhupshaji.me) · [Hugging Face](https://huggingface.co/Cyrax321) · [LinkedIn](https://linkedin.com/in/anandhupshaji) · anandhu@underresearch.com
