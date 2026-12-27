@@ -6,7 +6,7 @@ Founder, [Under Research Labs](https://github.com/Under-Research-Labs). ML syste
 
 I work on agent infrastructure that can be audited and run locally: agents that recover from failures, structured memory for agents, and small task-specific models for offline or on-prem use.
 
-16 open-weight models on Hugging Face · 24 upstream TensorFlow fixes · CONTINUUM has 4,230+ tests
+16 open-weight models on Hugging Face · 24 upstream TensorFlow fixes · 1 merged PyTorch PR · CONTINUUM has 4,230+ tests
 
 ## Work
 
@@ -65,6 +65,12 @@ I work on agent infrastructure that can be audited and run locally: agents that 
 - revert-115560-fix-misc-typos: [branch](https://github.com/Cyrax321/tensorflow/tree/revert-115560-fix-misc-typos)
 
 </details>
+
+## PyTorch, sktime and statsmodels
+
+- **PyTorch** ([#211134](https://github.com/pytorch/pytorch/pull/211134), merged): empty-tensor `all_gather` regression test in the shared c10d collectives suite, so every backend is covered.
+- **sktime** ([#12526](https://github.com/sktime/sktime/pull/12526), open): `Imputer` transform on panels with instances unseen in fit.
+- **statsmodels** ([#12594](https://github.com/statsmodels/statsmodels/pull/12594), open): `GLMResults.pred_table` for binary Binomial GLMs.
 
 ## Contact
 
