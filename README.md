@@ -6,7 +6,7 @@ Founder, [Under Research Labs](https://github.com/Under-Research-Labs). ML syste
 
 I work on agent infrastructure that can be audited and run locally: agents that recover from failures, structured memory for agents, and small task-specific models for offline or on-prem use.
 
-16 open-weight models on Hugging Face · 24 upstream TensorFlow fixes · 1 merged PyTorch PR · CONTINUUM has 4,230+ tests
+16 open-weight models on Hugging Face · contributions to TensorFlow core, PyTorch, statsmodels and sktime · CONTINUUM has 4,230+ tests
 
 ## Work
 
@@ -32,9 +32,17 @@ I work on agent infrastructure that can be audited and run locally: agents that 
 | **[SPPS](https://github.com/Cyrax321/SPPS-Mac-Os-Code-Base)** | Bijective O(n) tree serialisation. ESA 2026 Track E. Benchmarked on Apple M1, AMD EPYC and Ryzen. | [Mac](https://github.com/Cyrax321/SPPS-Mac-Os-Code-Base) · [EPYC](https://github.com/Cyrax321/spps-linux-experiment-results) · [Ryzen](https://github.com/Cyrax321/spps-experiments) |
 | **All models** | 16 open-weight models on Hugging Face, including the full QwerySmith 2.0, 1.1 and 1.0 families. | [huggingface.co/Cyrax321](https://huggingface.co/Cyrax321) |
 
-## TensorFlow
 
-24 upstream fixes in `tensorflow/tensorflow` across tensor math, gradient stability, Grappler, MLIR and XLA. [Fork](https://github.com/Cyrax321/tensorflow)
+## Open source
+
+Contributions upstream to TensorFlow core, PyTorch, statsmodels and sktime.
+
+| Project | Contributions |
+|:--------|:--------------|
+| **[TensorFlow core](https://github.com/tensorflow/tensorflow)** | 24 fixes across tensor math, gradient stability, Grappler, MLIR and XLA ([fork](https://github.com/Cyrax321/tensorflow)). |
+| **[PyTorch](https://github.com/pytorch/pytorch/pull/211134)** | Empty-tensor `all_gather` regression test in the shared c10d collectives suite (#211134, merged). |
+| **[statsmodels](https://github.com/statsmodels/statsmodels/pull/12594)** | `GLMResults.pred_table` for binary Binomial GLMs (#12594, merged). |
+| **[sktime](https://github.com/sktime/sktime/pull/12526)** | `Imputer` transform on panels with instances unseen in fit (#12526, open). |
 
 <details>
 <summary>All 24 TensorFlow fixes</summary>
@@ -65,12 +73,6 @@ I work on agent infrastructure that can be audited and run locally: agents that 
 - revert-115560-fix-misc-typos: [branch](https://github.com/Cyrax321/tensorflow/tree/revert-115560-fix-misc-typos)
 
 </details>
-
-## PyTorch, sktime and statsmodels
-
-- **PyTorch** ([#211134](https://github.com/pytorch/pytorch/pull/211134), merged): empty-tensor `all_gather` regression test in the shared c10d collectives suite, so every backend is covered.
-- **sktime** ([#12526](https://github.com/sktime/sktime/pull/12526), open): `Imputer` transform on panels with instances unseen in fit.
-- **statsmodels** ([#12594](https://github.com/statsmodels/statsmodels/pull/12594), open): `GLMResults.pred_table` for binary Binomial GLMs.
 
 ## Contact
 
