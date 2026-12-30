@@ -1,6 +1,6 @@
 # Anandhu P. Shaji (阿南杜皮沙吉 : Beans)
 
-Founder, [Under Research Labs](https://github.com/Under-Research-Labs). ML systems engineer and researcher.
+Founder, [Under Research Labs](https://github.com/Under-Research-Labs).
 
 [Portfolio](https://anandhupshaji.me) · [Hugging Face](https://huggingface.co/Cyrax321) · [LinkedIn](https://linkedin.com/in/anandhupshaji) · [Email](mailto:cyrax8590@gmail.com)
 
