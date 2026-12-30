@@ -1,4 +1,4 @@
-# Anandhu P. Shaji (Beans)
+# Anandhu P. Shaji (阿南杜皮沙吉 : Beans)
 
 Founder, [Under Research Labs](https://github.com/Under-Research-Labs). ML systems engineer and researcher.
 
