@@ -12,6 +12,7 @@ I work on agent infrastructure that can be audited and run locally: agents that 
 
 | Work | What it is | Links |
 |:-----|:-----------|:------|
+| **[Anya](https://github.com/Cyrax321/anya)** | Native macOS desktop assistant written in Rust. Everything ChatGPT Skydive can do, plus offline Whisper + Qwen3-4B + Kokoro voice mode. | [Code](https://github.com/Cyrax321/anya) · [Download DMG](https://github.com/Cyrax321/anya/releases/latest/download/Anya-0.2.0-macOS-arm64.dmg) · [Release](https://github.com/Cyrax321/anya/releases/tag/v0.2.0) |
 | **[CONTINUUM](https://github.com/Cyrax321/CONTINUUM)** | Verifiable recovery for long-running agents: semantic checkpoints, SHA-256 hash-chained event log, idempotent action ledger, 13-tool MCP server. 4,230+ tests. | [Code](https://github.com/Cyrax321/CONTINUUM) · [Demo](https://continuum-nu-six.vercel.app) · [PyPI](https://pypi.org/project/continuum-agent/) · [Docker](https://github.com/Cyrax321/CONTINUUM/pkgs/container/continuum) |
 | **[SNAGLINE](https://github.com/Cyrax321/SNAGLINE)** | Real-time failure detection for LLM agents, stdlib only. Loops, error cascades, goal drift, token runaway. 1.70 to 2.43 µs median latency. | [Code](https://github.com/Cyrax321/SNAGLINE) · [Docs](https://cyrax321.github.io/SNAGLINE/) · [PyPI](https://pypi.org/project/snagline/) |
 | **[MIEU](https://github.com/Cyrax321/mieu)** | Bi-temporal agent memory: MIEU-M1-Nano (149M) for gating and retrieval, MIEU-M1-Mini (600M) for consolidation into validated JSON operations. | [Code](https://github.com/Cyrax321/mieu) · [Nano (HF)](https://huggingface.co/Cyrax321/MIEU-M1-Nano) · [Mini (HF)](https://huggingface.co/Cyrax321/MIEU-M1-Mini) |
@@ -76,6 +77,6 @@ Contributions upstream to TensorFlow core, PyTorch, statsmodels and sktime.
 
 ## Contact
 
-Python · C++17 · PyTorch · TensorFlow/XLA · ONNX/GGUF · MCP · LangGraph · TypeScript
+Rust · Python · C++17 · PyTorch · TensorFlow/XLA · ONNX/GGUF · MCP · LangGraph · TypeScript
 
 [Portfolio](https://anandhupshaji.me) · [Hugging Face](https://huggingface.co/Cyrax321) · [LinkedIn](https://linkedin.com/in/anandhupshaji) · anandhu@underresearch.com
